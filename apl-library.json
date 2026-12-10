@@ -3,7 +3,7 @@
  "package": "pydicti",
  "version": "1.0.0",
  "title": "مكتبة pydicti للغة APL",
- "description": "مكتبة pydicti للغة APL. كلمات عربية للغة APL تلف حزمة pydicti.",
+ "description": "قواميس لا تفرّق بين حالة الأحرف بأسماء عربية: البناء والاشتقاق.",
  "entry": "pydicti_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
